@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/mtmd",
+  "stack": [
+    ".cpp(31)",
+    ".h(10)",
+    ".py(8)",
+    ".md(5)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 mtmd | Constellation-25",
+  "file_count": 73,
+  "gh_pages_url": "https://faceprintpay.github.io/mtmd/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/tools/mtmd/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/tools/mtmd/debug/mtmd-debug.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/tools/mtmd/tests/test-1-extracted.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/mtmd/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/mtmd/debug/mtmd-debug.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/mtmd/tests/test-1-extracted.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/mtmd/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/mtmd/debug/mtmd-debug.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/mtmd/tests/test-1-extracted.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/llamacpp/tools/mtmd/README.md"
+  ],
+  "synced_at": "2026-12-21T21:24:27.301258"
+}
